@@ -27,7 +27,7 @@ const Layout = () => {
 
     const menuItems = [
         { name: 'Tableau de bord', path: '/', icon: LayoutDashboard },
-        { name: 'Utilisateurs', path: '/users', icon: Users, roles: ['admin', 'manager'] },
+        { name: 'Utilisateurs', path: '/users', icon: Users, roles: ['admin'] },
         { name: 'Parkings', path: '/parkings', icon: MapPin, roles: ['admin', 'manager'] },
         { name: 'Tarifs', path: '/tariffs', icon: CreditCard, roles: ['admin', 'manager'] },
         { name: 'Entrées/Sorties', path: '/stationing', icon: Car, roles: ['admin', 'manager'] },
